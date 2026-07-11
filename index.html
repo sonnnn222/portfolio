@@ -78,7 +78,7 @@ nav.scrolled{background:var(--surface-strong);box-shadow:0 4px 20px rgba(0,0,0,0
 .page.active{display:block;}
 @keyframes pageSlideIn{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
 section{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:118px 1.5rem 5rem;}
-.eyebrow{font-family:var(--font-hand);font-size:1.25rem;font-weight:600;color:var(--blue-deeper);margin-bottom:.35rem;letter-spacing:.01em;animation:fadeInUp .8s ease;}
+.eyebrow{font-family:var(--font-body);font-size:0.85rem;font-weight:600;color:var(--blue-deeper);margin-bottom:.35rem;letter-spacing:.08em;text-transform:uppercase;animation:fadeInUp .8s ease;}
 [data-theme="dark"] .eyebrow{color:var(--sky);}
 @keyframes fadeInUp{from{opacity:0;transform:translateY(15px);}to{opacity:1;transform:translateY(0);}}
 .sec-title{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.7rem);font-weight:700;text-align:center;color:var(--ink);margin-bottom:.55rem;letter-spacing:-.01em;animation:fadeInUp .8s ease .1s both;}
@@ -108,7 +108,7 @@ section{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction
 .portrait-caption .p-sub{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sub);display:block;margin-top:.3rem;}
 .hero-info{text-align:left;}
 .hero-name{font-family:var(--font-display);font-size:clamp(2.1rem,4.6vw,3.2rem);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:.35rem;letter-spacing:-.01em;animation:fadeInUp .8s ease .3s both;}
-.hero-signature{font-family:var(--font-hand);font-size:1.3rem;color:var(--blue-deeper);font-weight:600;margin-bottom:1.2rem;animation:fadeInUp .8s ease .4s both;}
+.hero-signature{font-family:var(--font-body);font-size:1rem;color:var(--blue-deeper);font-weight:500;margin-bottom:1.2rem;font-style:italic;animation:fadeInUp .8s ease .4s both;}
 [data-theme="dark"] .hero-signature{color:var(--sky);}
 .hero-role{font-size:.96rem;color:var(--sub);font-weight:400;letter-spacing:.02em;margin-bottom:1.5rem;padding-left:.9rem;border-left:2px solid var(--blue-deep);animation:fadeInUp .8s ease .5s both;}
 [data-theme="dark"] .hero-role{border-color:var(--sky);}
@@ -143,8 +143,9 @@ section{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction
 .goal-list li i{color:var(--blue-deep);margin-top:.2rem;font-size:.78rem;flex-shrink:0;}
 [data-theme="dark"] .goal-list li i{color:var(--sky);}
 .quote-strip{max-width:700px;margin:4.5rem auto 0;text-align:center;padding:0 1rem;}
-.quote-strip p{font-family:var(--font-hand);font-size:1.5rem;color:var(--ink);line-height:1.5;font-weight:600;}
-.quote-strip span{display:block;margin-top:.6rem;font-family:var(--font-body);font-size:.8rem;color:var(--sub);letter-spacing:.05em;}
+.quote-strip blockquote{border:none;padding:0;margin:0;}
+.quote-strip p{font-family:var(--font-body);font-size:1.15rem;color:var(--ink);line-height:1.6;font-weight:400;font-style:italic;letter-spacing:.01em;}
+.quote-strip span{display:block;margin-top:.8rem;font-family:var(--font-body);font-size:.82rem;color:var(--sub);letter-spacing:.04em;font-weight:400;}
 .stats-row{display:flex;gap:1.3rem;justify-content:center;flex-wrap:wrap;margin-top:3.2rem;}
 .stat-card{background:var(--surface);border:1px solid var(--card-border);border-radius:18px;padding:1.1rem 1.7rem;text-align:center;box-shadow:var(--shadow-soft);min-width:110px;transition:all .3s ease;}
 .stat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
@@ -234,7 +235,7 @@ section{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction
 .conclusion-box p{font-size:.94rem;color:var(--ink-soft);line-height:1.85;}
 .future-box{border:1px dashed var(--card-border);border-radius:22px;padding:1.8rem;text-align:center;transition:all .3s ease;}
 .future-box:hover{background:var(--surface);}
-.future-box h4{font-family:var(--font-hand);font-size:1.4rem;color:var(--blue-deeper);margin-bottom:.8rem;font-weight:600;}
+.future-box h4{font-family:var(--font-body);font-size:1.1rem;color:var(--blue-deeper);margin-bottom:.8rem;font-weight:600;}
 [data-theme="dark"] .future-box h4{color:var(--sky);}
 .future-box p{font-size:.9rem;color:var(--ink-soft);line-height:1.85;max-width:600px;margin:0 auto;}
 .skills-cloud{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;}
@@ -276,7 +277,7 @@ footer i{color:var(--blue-deep);margin:0 .3rem;}
       <div class="hero-wrap">
         <div class="hero-portrait">
           <div class="monogram">
-            <img src="anh1.jpg" alt="Hà Thị Ngọc Linh" />
+            <img src="C:\Users\admin\OneDrive\Pictures\thpt2025\anh1.jpg" alt="Hà Thị Ngọc Linh" />
           </div>
           <div class="portrait-caption">
             <span class="p-hand">Ngọc Linh</span>
@@ -284,7 +285,6 @@ footer i{color:var(--blue-deep);margin:0 .3rem;}
         </div>
         <div class="hero-info">
           <h1 class="hero-name">Hà Thị Ngọc Linh</h1>
-          <p class="hero-signature">sinh viên · người kể chuyện bằng ngôn ngữ và công nghệ</p>
           <p class="hero-role">Sinh viên năm nhất ngành Ngôn ngữ Anh — Trường Đại học Ngoại ngữ, ĐHQGHN (ULIS)</p>
           <p class="hero-desc">Em tin rằng ngôn ngữ và công nghệ số không đối lập mà bổ trợ cho nhau: công nghệ giúp việc học ngôn ngữ trở nên cá nhân hoá và hiệu quả hơn, còn ngôn ngữ giúp con người sử dụng công nghệ một cách nhân văn và có chủ đích. Portfolio này ghi lại chặng đường đầu tiên em thực hành điều đó — qua môn học Công nghệ số &amp; Trí tuệ nhân tạo.</p>
           <div class="hero-tags">
@@ -320,7 +320,9 @@ footer i{color:var(--blue-deep);margin:0 .3rem;}
           </div>
         </div>
         <div class="quote-strip">
-          <p>"Công nghệ chỉ thực sự có ý nghĩa khi con người vẫn giữ vai trò làm chủ."</p>
+          <blockquote>
+            <p>"Công nghệ chỉ thực sự có ý nghĩa khi con người vẫn giữ vai trò làm chủ."</p>
+          </blockquote>
           <span>— điều em tâm niệm khi thực hành môn học này</span>
         </div>
         <div class="stats-row">
@@ -334,17 +336,15 @@ footer i{color:var(--blue-deep);margin:0 .3rem;}
   </div>
   <div id="page-projects" class="page">
     <section id="duan">
-      <p class="eyebrow">Hành trình sáng tạo</p>
-      <h2 class="sec-title">Dự án của tôi</h2>
-      <p class="sec-sub">6 bài thực hành Công nghệ số và AI — chạm nhẹ vào từng bài dưới đây để xem toàn văn báo cáo và bản PDF gốc.</p>
+      <h2 class="sec-title">Dự án</h2>
+      <p class="sec-sub">6 bài thực hành Công nghệ số &amp; AI — chạm nhẹ vào từng bài dưới đây để xem toàn văn báo cáo và bản PDF gốc.</p>
       <div class="cards-grid" id="projectsGrid"></div>
     </section>
   </div>
   <div id="page-summary" class="page">
     <section id="tongket">
-      <p class="eyebrow">Nhìn lại chặng đường</p>
       <h2 class="sec-title">Tổng kết</h2>
-      <p class="sec-sub">Những trải nghiệm, kiến thức và kỹ năng đạt được sau 6 bài thực hành Công nghệ số và AI</p>
+      <p class="sec-sub">Những trải nghiệm, kiến thức và kỹ năng đạt được sau 6 bài thực hành Công nghệ số &amp; AI</p>
       <div class="summary-wrap">
         <div class="sum-card">
           <h3><i class="fas fa-heart"></i> Trải nghiệm và cảm nhận cá nhân</h3>
@@ -380,7 +380,7 @@ footer i{color:var(--blue-deep);margin:0 .3rem;}
           <div class="glass-block gb-lav" style="margin-top:1rem;font-style:italic;"><i class="fas fa-quote-left" style="margin-right:.4rem;color:var(--lavender-deep);"></i>Nhờ kiên trì hoàn thiện từng phần và nhận được sự hỗ trợ từ các công cụ số, em đã khắc phục được những khó khăn này và hoàn thành Portfolio đúng yêu cầu.</div>
         </div>
         <div class="conclusion-box"><i class="fas fa-flag-checkered"></i><p><strong style="color:var(--ink);font-size:1.02rem;display:block;margin-bottom:.35rem;">Kết luận</strong>Qua quá trình xây dựng Portfolio, em không chỉ củng cố kiến thức về công nghệ số mà còn rèn luyện kỹ năng học tập chủ động, làm việc nhóm, tư duy phản biện và sử dụng AI một cách hiệu quả, có trách nhiệm. Đây sẽ là nền tảng quan trọng giúp em tiếp tục học tập và phát triển trong môi trường số hiện nay.</p></div>
-        <div class="future-box"><h4>Nhìn về phía trước</h4><p>Em dự định tiếp tục cập nhật portfolio này theo từng học kỳ, thử nghiệm nhiều công cụ số hơn trong việc thiết kế bài giảng tiếng Anh, và giữ vững nguyên tắc: AI là công cụ hỗ trợ tư duy, chứ không thay thế tư duy.</p></div>
+        <div class="future-box"><h3>Nhìn về phía trước</h3><p>Em dự định tiếp tục cập nhật portfolio này theo từng học kỳ, thử nghiệm nhiều công cụ số hơn trong việc thiết kế bài giảng tiếng Anh, và giữ vững nguyên tắc: AI là công cụ hỗ trợ tư duy, chứ không thay thế tư duy.</p></div>
         <div style="width:100%;">
           <p style="text-align:center;color:var(--sub);font-size:.84rem;margin-bottom:1.1rem;letter-spacing:.04em;">Kỹ năng đã tích luỹ</p>
           <div class="skills-cloud">
